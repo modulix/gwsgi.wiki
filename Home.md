@@ -1,5 +1,7 @@
 Welcome to the gwsgi wiki!
 
+![gwsgi architecture](https://raw.githubusercontent.com/modulix/gwsgi/master/doc/gwsgi.png)
+
 When creating your WSGI Python scripts, you can use specific environment variables created by gwsgi :
 
     wsgi_count
